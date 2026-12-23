@@ -14,4 +14,3 @@ Les prières des heures en français, avec des passages en copte.
 ## Fichiers
 `index.html` page, `style.css` design, `app.js` fonctionnement, `data.js` textes, `images/`, `icons/`, `fonts/`, `sw.js` mode hors ligne.
 
-Après une modification, change `agpeya-v1` en `agpeya-v2` dans `sw.js`.
