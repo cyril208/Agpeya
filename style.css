@@ -35,3 +35,7 @@ h2::after{content:'';display:block;width:3.5rem;margin:.4rem auto 0;border-top:3
 p{margin:.35rem 0}.b{font-weight:600}.i{font-style:italic;color:#665c46}
 .rep{border-left:4px solid var(--red);padding-left:.8rem;margin:1.1rem 0}.c{font-family:'Avva','Noto Sans Coptic',serif;font-size:1.05em}
 body.fr .c{display:none}body.fr .rep{border:0;padding:0;margin:0}
+.compteur{text-align:center;margin:.8rem 0 1.2rem}
+.compteur button{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.tap{display:block;width:100%;padding:1.1rem;border:3px double var(--gold);border-radius:14px;background:var(--red);color:#fbf3d8;font:500 18px Roboto,sans-serif}.tap b{font-size:28px}
+.fini .tap{background:#d4af37;border-color:var(--red);color:#2a1503}.raz{margin-top:.4rem;background:none;border:0;color:#665c46;font:14px Roboto,sans-serif;text-decoration:underline}
